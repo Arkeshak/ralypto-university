@@ -25,6 +25,10 @@ Arkeshkar · Seenujan · Harishchandran · Braynkanth
 
 </div>
 
+<div align="center">
+  <img src="docs/images/overview.jpg" alt="ProcureAgents - AI-Powered Inventory Optimization & Procurement System Overview" width="100%" />
+</div>
+
 ---
 
 > 🎬 **Project Walkthrough Video:** Watch the complete end-to-end demonstration on **[YouTube: youtu.be/ar2F83u0rZI](https://youtu.be/ar2F83u0rZI?si=yI85BGnhQP_kZbsn)** or stream directly from the repository at [**`project-demo.mp4`**](project-demo.mp4).
