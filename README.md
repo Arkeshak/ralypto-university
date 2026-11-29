@@ -10,11 +10,12 @@ Arkeshkar · Seenujan · Harishchandran · Braynkanth
 
 *A production-ready, auditable multi-agent AI system for retail inventory forecasting, supplier sourcing, expiry clearance, and human-governed procurement in modern retail and wholesale businesses.*
 
-[Demo Video](project-demo.mp4) · [Executive Summary](#executive-summary) · [Walkthrough](#application-walkthrough--user-experience) · [Core Features](#core-capabilities) · [Architecture](#multi-agent-architecture) · [Benchmark](#empirical-evaluation-benchmark) · [Quickstart](#setup--quickstart) · [Team](#team)
+[YouTube Demo Video](https://youtu.be/ar2F83u0rZI?si=yI85BGnhQP_kZbsn) · [Local Video (MP4)](project-demo.mp4) · [Executive Summary](#executive-summary) · [Walkthrough](#application-walkthrough--user-experience) · [Core Features](#core-capabilities) · [Architecture](#multi-agent-architecture) · [Benchmark](#empirical-evaluation-benchmark) · [Quickstart](#setup--quickstart) · [Team](#team)
 
 <br/>
 
-[![Demo Video](https://img.shields.io/badge/Demo%20Video-project--demo.mp4-E11D48?style=for-the-badge&logo=youtube&logoColor=white)](project-demo.mp4)
+[![YouTube Demo](https://img.shields.io/badge/YouTube-Watch%20Demo%20Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/ar2F83u0rZI?si=yI85BGnhQP_kZbsn)
+[![Demo Video MP4](https://img.shields.io/badge/Repository%20Video-project--demo.mp4-E11D48?style=for-the-badge&logo=film&logoColor=white)](project-demo.mp4)
 [![Python](https://img.shields.io/badge/Python-3.9%E2%80%933.12-0F766E?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![LangGraph](https://img.shields.io/badge/Orchestration-LangGraph-0F766E?style=for-the-badge)](https://langchain-ai.github.io/langgraph/)
 [![Forecasting](https://img.shields.io/badge/Forecasting-LightGBM%20ML-0D9488?style=for-the-badge)](https://lightgbm.readthedocs.io)
@@ -26,7 +27,7 @@ Arkeshkar · Seenujan · Harishchandran · Braynkanth
 
 ---
 
-> 🎬 **Project Walkthrough Video:** Watch the complete end-to-end demonstration showcasing the live multi-agent workflow, stock alerts, LightGBM forecasting, supplier selection, clearance markdowns, and manager approvals: [**`project-demo.mp4`**](project-demo.mp4).
+> 🎬 **Project Walkthrough Video:** Watch the complete end-to-end demonstration on **[YouTube: youtu.be/ar2F83u0rZI](https://youtu.be/ar2F83u0rZI?si=yI85BGnhQP_kZbsn)** or stream directly from the repository at [**`project-demo.mp4`**](project-demo.mp4).
 
 ---
 
